@@ -115,12 +115,16 @@ h1 {
   letter-spacing: -.8px;
 }
 .affiliation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 6px;
   margin: 5px 0 12px;
   color: var(--muted);
   font-size: 15.4px;
   line-height: 1.5;
 }
-.profile-links { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; white-space: nowrap; }
+.profile-links { display: inline-flex; align-items: center; gap: 6px; vertical-align: baseline; white-space: nowrap; }
 .profile-links a { font-weight: 500; }
 .theme-toggle {
   display: inline-flex;
@@ -240,7 +244,7 @@ h1 {
   }
   .biography { grid-column: 1; grid-row: 3; width: 100%; text-align: left; }
   h1 { font-size: 34.1px; }
-  .affiliation { margin-bottom: 0; font-size: 13.2px; }
+  .affiliation { justify-content: center; margin-bottom: 0; font-size: 13.2px; }
   .research { margin-top: 23.1px; }
 }
 
@@ -256,6 +260,7 @@ h1 {
 }
 
 @media (max-width: 380px) {
+  .affiliation { display: block; }
   .profile-links { display: flex; justify-content: center; margin-top: 4px; }
   .profile-links > span:first-child { display: none; }
 }
