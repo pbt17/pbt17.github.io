@@ -6,9 +6,8 @@ markdown: kramdown
 kramdown:
   input: GFM
 
-# Design defaults. Fonts: garamond or system.
+# Color accent: blue or forest. Typography uses system fonts.
 accent: blue
-font: system
 
 name: Pranay Tankala
 footer_name: Pranay Bennett Tankala

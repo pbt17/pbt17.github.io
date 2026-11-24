@@ -2,13 +2,12 @@
 layout: default
 ---
 
-I am a student of [Cynthia Dwork](https://dwork.seas.harvard.edu) in Harvard's [Theory of Computation](https://toc.seas.harvard.edu) group interested in questions about artificial intelligence related to pseudorandomness, privacy, fairness, and alignment.
+I am a student of [Cynthia Dwork](https://dwork.seas.harvard.edu) in Harvard's [Theory of Computation](https://toc.seas.harvard.edu) group researching aspects of artificial intelligence related to pseudorandomness, privacy, fairness, and alignment.
 I was an intern on Apple's [Machine Learning Research](https://machinelearning.apple.com/)
 team in 2025 and 2026, working with [Parikshit Gopalan](https://parikg.github.io/),
 [Vitaly Feldman](https://vtaly.net/), and [Kunal Talwar](https://kunaltalwar.org/).
 I graduated *summa cum laude* from Harvard College in 2021 with an A.B. in Computer Science
-and Mathematics, a secondary in Statistics, and an S.M. in Computer Science, where
-I was on the [competitive programming team](https://cphof.org/profile/codeforces:pbt17).
+and Mathematics, a secondary in Statistics, and an S.M. in Computer Science. I was on Harvard's [competitive programming team](https://cphof.org/profile/codeforces:pbt17).
 
 I grew up in Cary, North Carolina and attended [Cary Academy](https://www.caryacademy.org/).
 In my free time, I enjoy [playing the piano](https://youtu.be/u_9iX6jMtzU).
@@ -39,29 +38,6 @@ With Cynthia Dwork
 With Cynthia Dwork, Daniel Lee, and Huijia Lin  
 *Conference on Learning Theory (COLT) · 2023*
 
-### Differential Privacy
-
-A core tenet of responsible computing is mathematically rigorous data privacy, and _differential privacy_ (Dwork, McSherry, Nissim, and Smith, 2006) is the leading framework for providing such protection.
-
-#### [Differentially Private Verification of Distribution Properties](https://arxiv.org/pdf/2604.10819)
-
-With Elbert Du, Cynthia Dwork, and Linjun Zhang  
-*Preprint · 2026*
-
-#### [Differentially Private Learning Beyond the Classical Dimensionality Regime](https://arxiv.org/pdf/2411.13682)
-
-With Cynthia Dwork and Linjun Zhang  
-*Theory of Cryptography Conference (TCC) · 2025*
-
-Non-archival presentations:  
-Theory and Practice of Differential Privacy (TPDP) · 2025 — Oral Presentation  
-Symposium on Foundations of Responsible Computing (FORC) · 2025 — Highlights Track
-
-#### [Privately Estimating a Gaussian: Efficient, Robust, and Optimal](https://arxiv.org/pdf/2212.08018)
-
-With Daniel Alabi, Pravesh Kothari, Prayaag Venkat, and Fred Zhang  
-*Symposium on Theory of Computing (STOC) · 2023*
-
 ### Fairness and Alignment
 
 As AI becomes increasingly involved in consequential decision-making, it is important to anticipate and navigate its pitfalls in the _fairness_ of its treatment of a diverse user base and the _alignment_ between its behavior and these users' best interests.
@@ -85,6 +61,29 @@ With Sílvia Casacuberta, Parikshit Gopalan, Varun Kanade, Omer Reingold, and Ko
 
 With Cynthia Dwork, Chris Hays, Nicole Immorlica, and Juan Perdomo  
 *Conference on Learning Theory (COLT) · 2025*
+
+### Differential Privacy
+
+A core tenet of responsible computing is mathematically rigorous data privacy, and _differential privacy_ (Dwork, McSherry, Nissim, and Smith, 2006) is the leading framework for providing such protection.
+
+#### [Differentially Private Verification of Distribution Properties](https://arxiv.org/pdf/2604.10819)
+
+With Elbert Du, Cynthia Dwork, and Linjun Zhang  
+*Preprint · 2026*
+
+#### [Differentially Private Learning Beyond the Classical Dimensionality Regime](https://arxiv.org/pdf/2411.13682)
+
+With Cynthia Dwork and Linjun Zhang  
+*Theory of Cryptography Conference (TCC) · 2025*
+
+Non-archival presentations:  
+Theory and Practice of Differential Privacy (TPDP) · 2025 — Oral Presentation  
+Symposium on Foundations of Responsible Computing (FORC) · 2025 — Highlights Track
+
+#### [Privately Estimating a Gaussian: Efficient, Robust, and Optimal](https://arxiv.org/pdf/2212.08018)
+
+With Daniel Alabi, Pravesh Kothari, Prayaag Venkat, and Fred Zhang  
+*Symposium on Theory of Computing (STOC) · 2023*
 
 ### Other Research
 
