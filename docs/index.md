@@ -5,7 +5,7 @@ layout: default
 I am a student of [Cynthia Dwork](https://dwork.seas.harvard.edu) in Harvard's [Theory of Computation](https://toc.seas.harvard.edu) group researching aspects of artificial intelligence related to pseudorandomness, privacy, fairness, and alignment.
 I was an intern on Apple's [Machine Learning Research](https://machinelearning.apple.com/)
 team in 2025 and 2026, working with [Parikshit Gopalan](https://parikg.github.io/),
-[Vitaly Feldman](https://vtaly.net/), and [Kunal Talwar](https://kunaltalwar.org/).
+[Vitaly Feldman](https://vtaly.net/), and [Kunal Talwar](http://kunaltalwar.org/).
 I graduated *summa cum laude* from Harvard College in 2021 with an A.B. in Computer Science
 and Mathematics, a secondary in Statistics, and an S.M. in Computer Science. I was on Harvard's [competitive programming team](https://cphof.org/profile/codeforces:pbt17).
 
