@@ -1,17 +1,69 @@
 /* Content is in index.md; identity and accent color are in _config.yml. */
 :root {
+  color-scheme: light;
   --ink: #242b32;
   --muted: #626970;
   --accent: #315d7e;
   --accent-hover: #163d5c;
   --line: #dfe4e8;
   --paper: #fff;
+  --placeholder-bg: #f4f5f5;
+  --placeholder-ink: #899299;
+  --award-ink: #704b0a;
+  --award-bg: #fff3cd;
+  --award-border: #d5ae55;
+  --award-star: #91620e;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 
 :root[data-accent="forest"] {
   --accent: #326252;
   --accent-hover: #194334;
+}
+
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ink: #e1e7ed;
+    --muted: #a6b0bb;
+    --accent: #94bfea;
+    --accent-hover: #c4ddf7;
+    --line: #35404c;
+    --paper: #161b22;
+    --placeholder-bg: #202833;
+    --placeholder-ink: #a6b0bb;
+    --award-ink: #f1cd79;
+    --award-bg: #352b17;
+    --award-border: #795d2e;
+    --award-star: #e5b954;
+  }
+  :root[data-accent="forest"][data-theme="dark"] {
+    --accent: #94cdb6;
+    --accent-hover: #bce9d6;
+  }
+}
+
+/* Follow the device preference even if JavaScript is unavailable. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --ink: #e1e7ed;
+    --muted: #a6b0bb;
+    --accent: #94bfea;
+    --accent-hover: #c4ddf7;
+    --line: #35404c;
+    --paper: #161b22;
+    --placeholder-bg: #202833;
+    --placeholder-ink: #a6b0bb;
+    --award-ink: #f1cd79;
+    --award-bg: #352b17;
+    --award-border: #795d2e;
+    --award-star: #e5b954;
+  }
+  :root[data-accent="forest"]:not([data-theme]) {
+    --accent: #94cdb6;
+    --accent-hover: #bce9d6;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -30,18 +82,18 @@ body {
 }
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-hover); }
-a:focus-visible {
+a:focus-visible, button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
-  border-radius: 2px;
 }
+a:focus-visible { border-radius: 2px; }
 .skip-link {
   position: absolute;
   top: -80px;
   left: 16px;
   z-index: 10;
   padding: 8px 16px;
-  background: #fff;
+  background: var(--paper);
 }
 .skip-link:focus { top: 8px; }
 
@@ -68,8 +120,29 @@ h1 {
   font-size: 15.4px;
   line-height: 1.5;
 }
-.profile-links { white-space: nowrap; }
+.profile-links { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; white-space: nowrap; }
 .profile-links a { font-weight: 500; }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  margin-left: 4px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--accent-hover); border-color: currentColor; }
+.theme-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.theme-icon-sun { display: none; }
+:root[data-theme="dark"] .theme-icon-sun { display: block; }
+:root[data-theme="dark"] .theme-icon-moon { display: none; }
 .biography p { margin: 0; font-size: 17.05px; line-height: 1.5; }
 .biography p + p { margin-top: 8.4px; }
 .portrait {
@@ -88,8 +161,8 @@ h1 {
   justify-content: center;
   gap: 10px;
   border: 1px solid var(--line);
-  background: #f4f5f5;
-  color: #899299;
+  background: var(--placeholder-bg);
+  color: var(--placeholder-ink);
 }
 .placeholder-mark { font: 400 35px/1 Georgia, serif; letter-spacing: 2px; }
 .placeholder-caption { font: 10px/1.4 var(--sans); }
@@ -126,15 +199,15 @@ h1 {
   display: inline-block;
   margin-left: 7px;
   padding: 2px 7px;
-  border: 1px solid #d5ae55;
+  border: 1px solid var(--award-border);
   border-radius: 3px;
-  background: #fff3cd;
-  color: #704b0a;
+  background: var(--award-bg);
+  color: var(--award-ink);
   font: 700 12.1px/1.4 var(--sans);
   white-space: nowrap;
   vertical-align: 1px;
 }
-.paper-entry strong::before { content: "★"; margin-right: 5px; color: #91620e; }
+.paper-entry strong::before { content: "★"; margin-right: 5px; color: var(--award-star); }
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -182,12 +255,17 @@ h1 {
   .portrait { width: 154px; height: 195.0667px; }
 }
 
+@media (max-width: 380px) {
+  .profile-links { display: flex; justify-content: center; margin-top: 4px; }
+  .profile-links > span:first-child { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
 
 @media print {
-  .skip-link { display: none !important; }
+  .skip-link, .theme-toggle { display: none !important; }
   .site-shell { width: 100%; margin: 0; }
   .paper-entry { break-inside: avoid; }
 }
