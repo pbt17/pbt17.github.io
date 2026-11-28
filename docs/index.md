@@ -21,12 +21,12 @@ Many complex objects can be split into simple, orderly, and _structured_ parts, 
 #### [Agnostic Learning by Imitating](https://arxiv.org/pdf/2611.05346)
 
 With Sílvia Casacuberta, Parikshit Gopalan, Varun Kanade, Omer Reingold, and Konstantinos Stavropoulos  
-*Preprint · 2026*
+*Preprint · 2026 · [Video](https://drive.google.com/file/d/1vSd6T5KU60_NvairtVpLuShDrsoQ88oE/view?usp=sharing)*
 
 #### [Universal Hardness From Masking Channels](https://arxiv.org/pdf/2611.05296)
 
 With Parikshit Gopalan and Manoj Prabhakaran  
-*Preprint · 2026*
+*Preprint · 2026 · [Video](https://drive.google.com/file/d/18XS7aGiTBjbAK1mjvwFJfWLk3-Hfj2ay/view?usp=sharing)*
 
 #### [Efficient and Private Property Testing via Indistinguishability](https://arxiv.org/pdf/2511.03653)
 
