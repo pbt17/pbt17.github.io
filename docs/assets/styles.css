@@ -177,9 +177,9 @@ h1 {
   font: 600 25.3px/1.25 var(--sans);
   letter-spacing: -.3px;
 }
-.research { margin-top: 24.15px; }
+.research { margin-top: 36px; }
 .research-topic h2 {
-  margin: 23.1px 0 12px;
+  margin: 36px 0 12px;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--line);
   color: var(--ink);
@@ -245,7 +245,8 @@ h1 {
   .biography { grid-column: 1; grid-row: 3; width: 100%; text-align: left; }
   h1 { font-size: 34.1px; }
   .affiliation { justify-content: center; margin-bottom: 0; font-size: 13.2px; }
-  .research { margin-top: 23.1px; }
+  .research { margin-top: 32px; }
+  .research-topic h2 { margin-top: 32px; }
 }
 
 @media (max-width: 430px) {
