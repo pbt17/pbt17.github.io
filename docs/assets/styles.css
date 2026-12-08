@@ -217,7 +217,7 @@ h1 {
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-top: 21px;
+  margin-top: 36px;
   padding: 12px 0 20px;
   border-top: 1px solid var(--line);
   color: var(--muted);
@@ -246,6 +246,7 @@ h1 {
   h1 { font-size: 34.1px; }
   .affiliation { justify-content: center; margin-bottom: 0; font-size: 13.2px; }
   .research { margin-top: 32px; }
+  .site-footer { margin-top: 32px; }
   .research-topic h2 { margin-top: 32px; }
 }
 
