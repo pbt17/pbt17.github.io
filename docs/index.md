@@ -76,9 +76,9 @@ With Elbert Du, Cynthia Dwork, and Linjun Zhang
 With Cynthia Dwork and Linjun Zhang  
 *Theory of Cryptography Conference (TCC) · 2025*
 
-Non-archival presentations:  
-Theory and Practice of Differential Privacy (TPDP) · 2025 — Oral Presentation  
-Symposium on Foundations of Responsible Computing (FORC) · 2025 — Highlights Track
+Non-Archival Presentations:  
+Theory and Practice of Differential Privacy (TPDP) · 2025 · Oral Presentation  
+Symposium on Foundations of Responsible Computing (FORC) · 2025 · Highlights Track
 
 #### [Privately Estimating a Gaussian: Efficient, Robust, and Optimal](https://arxiv.org/pdf/2212.08018)
 
